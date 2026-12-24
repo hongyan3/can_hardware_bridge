@@ -1,0 +1,14 @@
+__pycache__/
+.pytest_cache/
+.venv/
+*.egg-info/
+dist/
+build/
+src/can_hardware_bridge/drivers/
+
+
+.ruff_cache/
+*.dll
+*.pyd
+*.exe
+*.whl

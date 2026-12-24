@@ -1,0 +1,6 @@
+include README.md LICENSE
+recursive-include docs *.md *.txt
+recursive-include scripts *.py
+recursive-include tests *.py
+prune src/can_hardware_bridge/drivers
+global-exclude *.dll *.pyd *.exe *.whl *.pyc
